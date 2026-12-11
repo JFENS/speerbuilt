@@ -60,3 +60,5 @@ blockquote.card{margin:0}blockquote p{font-size:1.1rem;margin-top:0}blockquote f
 .item img{width:72px;height:72px;object-fit:cover;border-radius:4px}.item div{flex:1;min-width:0}
 .item .del{background:none;border:1px solid #b00020;color:#b00020;border-radius:4px;padding:6px 10px;font:inherit}
 .msg{background:#e8f5e9;padding:10px;border-radius:6px}
+
+.desk{display:none}@media(min-width:720px){.mob{display:none}.desk{display:inline}}

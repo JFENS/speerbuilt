@@ -25,7 +25,7 @@ export default async function Home() {
           <a href="#services">Services</a>
           <a href="#projects">Projects</a>
           <a href="#quote">Contact</a>
-          <a className="btn small" href={tel}>{SITE.phone || 'Free quote'}</a>
+          <a className="btn small" href={tel}>{SITE.phone ? 'Call Now' : 'Free quote'}</a>
         </nav>
       </header>
 
@@ -36,7 +36,7 @@ export default async function Home() {
             <h1>Building your dream,<br />done properly.</h1>
             <p className="lead">Kitchens, bathrooms, renovations and extensions from a builder with 18 years of experience.</p>
             <div className="cta">
-              {SITE.phone && <a className="btn" href={tel}>Call {SITE.phone}</a>}
+              {SITE.phone && <a className="btn" href={tel}><span className="mob">Call Now</span><span className="desk">Call {SITE.phone}</span></a>}
               <a className="btn ghost" href="#quote">Get a free quote</a>
             </div>
           </div>
