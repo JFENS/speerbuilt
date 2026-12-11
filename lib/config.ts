@@ -1,7 +1,7 @@
 export const SITE = {
   name: 'Speer Built',
   url: process.env.NEXT_PUBLIC_SITE_URL || 'https://speerbuilt.com.au',
-  phone: process.env.NEXT_PUBLIC_PHONE || '',
+  phone: process.env.NEXT_PUBLIC_PHONE || '0431 070 102',
   email: process.env.NEXT_PUBLIC_EMAIL || '',
   abn: process.env.NEXT_PUBLIC_ABN || '',
   licence: process.env.NEXT_PUBLIC_LICENCE || '',

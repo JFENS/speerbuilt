@@ -15,7 +15,7 @@ async function load() {
 
 export default async function Home() {
   const { projects, testimonials } = await load();
-  const tel = SITE.phone ? `tel:${SITE.phone.replace(/\s/g, '')}` : '#quote';
+  const tel = SITE.phone ? `tel:${SITE.phone.replace(/\s/g, '').replace(/^0/, '+61')}` : '#quote';
 
   return (
     <>
@@ -36,8 +36,8 @@ export default async function Home() {
             <h1>Building your dream,<br />done properly.</h1>
             <p className="lead">Kitchens, bathrooms, renovations and extensions from a builder with 18 years of experience.</p>
             <div className="cta">
-              <a className="btn" href="#quote">Get a free quote</a>
-              <a className="btn ghost" href="#projects">See our work</a>
+              {SITE.phone && <a className="btn" href={tel}>Call {SITE.phone}</a>}
+              <a className="btn ghost" href="#quote">Get a free quote</a>
             </div>
           </div>
         </section>
